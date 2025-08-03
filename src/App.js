@@ -506,7 +506,7 @@ const DataAnalystPortfolio = () => {
             <div className="bg-white/5 backdrop-blur-sm rounded-lg p-6 border border-white/10">
               <MapPin className="w-8 h-8 text-pink-400 mx-auto mb-4" />
               <h3 className="text-lg font-semibold mb-2 text-center">Location</h3>
-              <p className="text-gray-300 text-center">Hyderabad, India</p>
+              <p className="text-gray-300 text-center">Pune, India</p>
             </div>
           </div>
 
