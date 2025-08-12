@@ -240,36 +240,51 @@ const DataAnalystPortfolio = () => {
         )}
       </nav>
 
-      {/* Hero Section */}
-      <section className="relative z-10 min-h-screen flex items-center justify-center px-4">
-        <div className="text-center max-w-4xl mx-auto">
-          <h1 className="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 bg-clip-text text-transparent animate-pulse">
-            Aditya Malkalpatte
-            <br />
-            Data Analyst
-          </h1>
-          <p className="text-xl md:text-2xl mb-8 text-gray-300">
-            Transforming Data into Actionable Insights
-          </p>
-          <p className="text-lg mb-12 text-gray-400 max-w-2xl mx-auto">
-            Passionate about discovering patterns, creating visualizations, and driving business decisions through data-driven analysis.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <button
-              onClick={() => scrollToSection('projects')}
-              className="bg-gradient-to-r from-blue-500 to-purple-600 hover:from-blue-600 hover:to-purple-700 px-8 py-3 rounded-full font-semibold transition-all duration-300 transform hover:scale-105"
-            >
-              View My Work
-            </button>
-            <button
-              onClick={() => scrollToSection('contact')}
-              className="border border-white/30 hover:border-white/60 px-8 py-3 rounded-full font-semibold transition-all duration-300 transform hover:scale-105"
-            >
-              Get In Touch
-            </button>
-          </div>
+     {/* Hero Section */}
+<section className="relative z-10 min-h-screen flex items-center justify-center px-4">
+  <div className="text-center max-w-6xl mx-auto">
+    <div className="flex flex-col md:flex-row items-center justify-center gap-8 mb-8">
+      <div className="text-center md:text-left md:w-1/2">
+        <h1 className="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 bg-clip-text text-transparent animate-pulse">
+          Aditya Malkalpatte
+          <br />
+          Data Analyst
+        </h1>
+      </div>
+      <div className="md:w-1/2 flex justify-center">
+        <div className="relative w-64 h-64 md:w-80 md:h-80">
+          <img
+            src="/profile-photo.jpg"
+            alt="Aditya Malkalpatte"
+            className="rounded-full shadow-2xl object-cover w-full h-full border-4 border-purple-500"
+          />
+          <div className="absolute inset-0 rounded-full bg-gradient-to-r from-blue-500/20 to-purple-500/20 animate-pulse"></div>
         </div>
-      </section>
+      </div>
+    </div>
+    
+    <p className="text-xl md:text-2xl mb-8 text-gray-300">
+      Transforming Data into Actionable Insights
+    </p>
+    <p className="text-lg mb-12 text-gray-400 max-w-2xl mx-auto">
+      Passionate about discovering patterns, creating visualizations, and driving business decisions through data-driven analysis.
+    </p>
+    <div className="flex flex-col sm:flex-row gap-4 justify-center">
+      <button
+        onClick={() => scrollToSection('projects')}
+        className="bg-gradient-to-r from-blue-500 to-purple-600 hover:from-blue-600 hover:to-purple-700 px-8 py-3 rounded-full font-semibold transition-all duration-300 transform hover:scale-105"
+      >
+        View My Work
+      </button>
+      <button
+        onClick={() => scrollToSection('contact')}
+        className="border border-white/30 hover:border-white/60 px-8 py-3 rounded-full font-semibold transition-all duration-300 transform hover:scale-105"
+      >
+        Get In Touch
+      </button>
+    </div>
+  </div>
+</section>
 
       {/* About Section */}
       <section id="about" className="relative z-10 py-20 px-4">
